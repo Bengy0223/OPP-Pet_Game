@@ -38,4 +38,33 @@ body {
   #actions {
     margin-top: 20px;
   }
-  
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+  }
+
+  /* Title Navbar */
+  nav {
+    background-color: #ff9800;
+    padding: 15px 0;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+
+  .pet {
+    width: 200px;
+    cursor: pointer;
+    margin: 20px 0;
+  }
+
+  button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
