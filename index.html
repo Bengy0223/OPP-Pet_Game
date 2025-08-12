@@ -7,7 +7,29 @@
   <script src="./script.js"></script>
 </head>
 <body>
-  <h1>🐶🐱 Pet Clicker Game</h1>
+    <nav>🐶🐱 Pet Clicker Game</nav>
+
+    <p>Pick your pet:</p>
+    <button onclick="choosePet('dog')">Dog</button>
+    <button onclick="choosePet('cat')">Cat</button>
+    <button onclick="choosePet('bird')">Bird</button>
+    <button onclick="choosePet('rabbit')">Rabbit</button>
+  
+    <div id="game" style="display:none;">
+      <img id="petImage" class="pet" src="" alt="Your Pet" onclick="playWithPet()">
+      <div id="counter">Times played: 0</div>
+      <div id="actions"></div>
+    </div>
+
+
+
+
+
+
+
+
+
+  <!-- <h1>🐶🐱 Pet Clicker Game</h1>
 
   <p>Pick your pet:</p>
   <button onclick="choosePet('dog')">Dog</button>
@@ -19,7 +41,7 @@
     <img id="petImage" class="pet" src="" alt="Your Pet" onclick="playWithPet()">
     <div id="counter">Times played: 0</div>
     <div id="actions"></div>
-  </div>
+  </div> -->
 
 </body>
 </html>
